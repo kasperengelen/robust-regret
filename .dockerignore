@@ -1,0 +1,8 @@
+.venv
+.mypy_cache
+.pytest_cache
+.ruff_cache
+working_dir
+.git
+__pycache__
+*.pyc
